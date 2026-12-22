@@ -1,5 +1,7 @@
 # RAGTrace: Visualization & Diagnostic Platform for RAG
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > **This repository is the official implementation of the paper:**
 > **RAGTrace: Understanding and Refining Retrieval-Generation Dynamics in Retrieval-Augmented Generation**
 
@@ -58,4 +60,4 @@ RAGTrace is a visualization and diagnostic platform for Retrieval-Augmented Gene
 
 ## Contribution & License
 - Contributions via Issues and PRs are welcome.
-- This project is licensed under the MIT License. 
+- This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
